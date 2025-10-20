@@ -1,0 +1,4 @@
+Pasteurized cheeses: 800
+Raw cheeses: 115
+Organic cheeses with >41% moisture: 53
+Most common milk type in Canada: Cow
